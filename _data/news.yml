@@ -4,6 +4,9 @@
 #   date: a plain string, printed as-is (e.g. "Jul 2026")
 #   text: one sentence. Markdown links work: [label](https://…)
 
+- date: "Dec 2026"
+  text: "[Recieved K99/R00 pathway to independence award from NINDS]"
+
 - date: "Sep 2026"
   text: "[A luminance-induced expansion aftereffect](https://journals.sagepub.com/doi/10.1177/03010066261485942) is now published in *Perception*."
 
